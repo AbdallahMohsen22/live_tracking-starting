@@ -1,0 +1,9 @@
+# Show Dart as the project language: hide generated platform scaffolding
+android/** linguist-vendored
+ios/** linguist-vendored
+macos/** linguist-vendored
+linux/** linguist-vendored
+windows/** linguist-vendored
+web/** linguist-vendored
+**/CMakeLists.txt linguist-vendored
+**/Makefile linguist-vendored
